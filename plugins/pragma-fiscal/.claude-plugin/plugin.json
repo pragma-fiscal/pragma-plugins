@@ -1,0 +1,8 @@
+{
+  "name": "pragma-fiscal",
+  "version": "0.1.2",
+  "description": "Orienta o Claude a pesquisar jurisprudência tributária e simular IBS/CBS por produto ou nota fiscal usando o PRAGMA.",
+  "author": { "name": "PRAGMA Fiscal" },
+  "homepage": "https://pragmafiscal.com.br",
+  "keywords": ["tributario", "jurisprudencia", "reforma-tributaria", "ibs", "cbs"]
+}

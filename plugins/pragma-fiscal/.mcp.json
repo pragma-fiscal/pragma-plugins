@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "pragma": {
+      "type": "http",
+      "url": "https://pragma-mcp-publico-production.up.railway.app/mcp"
+    }
+  }
+}

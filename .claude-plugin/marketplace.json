@@ -1,0 +1,18 @@
+{
+  "name": "pragma",
+  "owner": {
+    "name": "PRAGMA Fiscal",
+    "url": "https://pragmafiscal.com.br"
+  },
+  "plugins": [
+    {
+      "name": "pragma-fiscal",
+      "source": "./plugins/pragma-fiscal",
+      "description": "Pesquisa de jurisprudência tributária e simulações de IBS/CBS com sua conta PRAGMA.",
+      "homepage": "https://pragmafiscal.com.br/conectar"
+    }
+  ],
+  "metadata": {
+    "description": "Plugins do PRAGMA Fiscal para pesquisa tributária e simulações com sua conta PRAGMA."
+  }
+}

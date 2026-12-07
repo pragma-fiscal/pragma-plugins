@@ -6,7 +6,7 @@ Plugin para pesquisar jurisprudência tributária e simular IBS/CBS no Claude co
 
 1. Abra **Personalizar → Plugins**.
 2. Em **Plugins pessoais**, clique em **+ → Adicionar marketplace → Adicionar de um repositório**.
-3. Cole `https://github.com/tulioluizba/pragma-plugins`.
+3. Cole `https://github.com/pragma-fiscal/pragma-plugins`.
 4. Selecione **pragma-fiscal** no marketplace **pragma** e clique em **Instalar**.
 5. Ative o plugin. Se solicitado, conecte o PRAGMA com a mesma conta que já utiliza.
 
@@ -17,7 +17,7 @@ Já usa o conector PRAGMA? Mantenha sua conexão e conta. Não há nova assinatu
 ## Claude Code
 
 ```text
-/plugin marketplace add tulioluizba/pragma-plugins
+/plugin marketplace add pragma-fiscal/pragma-plugins
 /plugin install pragma-fiscal@pragma
 ```
 
